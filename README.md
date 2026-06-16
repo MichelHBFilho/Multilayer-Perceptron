@@ -11,9 +11,7 @@ Este projeto foi desenvolvido como um exercício de estudo sobre o funcionamento
 ├── NeuronioMCP.hpp / .cpp   # Neurônio individual (pesos, viés, ativação, backprop, serialização)
 ├── Camada.hpp / .cpp        # Camada de neurônios (Oculta e Saída)
 ├── MLP.hpp / .cpp           # Rede MLP completa (múltiplas camadas)
-├── main.cpp                 # Leitura de dados, configuração da rede, treinamento e menu interativo
-├── entradas.in              # Arquivo de entradas de treino
-└── saidas.out               # Arquivo de saídas esperadas
+└──  main.cpp                # Leitura de dados, configuração da rede, treinamento e menu interativo
 ```
 
 ## Arquitetura
@@ -66,13 +64,13 @@ v21 v22 ... v2c
 ## Compilação
 
 ```bash
-g++ -std=c++17 -O2 main.cpp MLP.cpp Camada.cpp NeuronioMCP.cpp -o a.out
+g++ -std=c++17 -O2 *.cpp -Iincludes -o redeNeural
 ```
 
 ## Execução
 
 ```bash
-./a.out entradas.in saidas.out
+./redeNeural entradas.in saidas.out
 ```
 
 ### Fluxo do programa
